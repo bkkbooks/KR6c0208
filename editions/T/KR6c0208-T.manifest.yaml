@@ -1,0 +1,204 @@
+canonical_identifier: bkk:krp/KR6c0208/T/v1
+canonical_location: https://kanripo.org/bkk/KR6c0208/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 仁王護國般若波羅蜜多經疏
+  identifiers:
+    krp: KR6c0208
+    cbeta: T33n1709
+    cbeta_old_id: T33n1709
+    authorityid: CA0002639
+    json_key: T1709
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T33/T33n1709.xml
+    old_id: T33n1709
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0208_000-T.yaml, hash: 'sha256:c65c984fa24699dda1d25ae8c61f549101af40852acdee0189e7dfa06703b0cd'}
+  - {seq: 2, filename: KR6c0208_002-T.yaml, hash: 'sha256:821e90a048f24d4413b7b9dc1a2ff860efa4f8cd44a155be80b064df671ee00b'}
+  - {seq: 3, filename: KR6c0208_003-T.yaml, hash: 'sha256:886058b49955593ebd92183ba3d6550207b2cc4afb9e80240aedea5b92c2318a'}
+  - {seq: 4, filename: KR6c0208_004-T.yaml, hash: 'sha256:06e4d335f3e3b2811c15901d23ca6856b16198cb88d9b85852f048c0e63ea36a'}
+  - {seq: 5, filename: KR6c0208_005-T.yaml, hash: 'sha256:c84cd2b33fa2e24526208b0cb3bab547a6d58b3322204d68652485f04223a9a2'}
+  - {seq: 6, filename: KR6c0208_006-T.yaml, hash: 'sha256:9aec28c8411126f6859048fac9bc179b6224ea9a135b0b21181cfc2d8a71594a'}
+  - {seq: 7, filename: KR6c0208_007-T.yaml, hash: 'sha256:32d507cee5c9fe8ad266d5f200201618db2a1217d380faed8fea9865ac455338'}
+  - {seq: 8, filename: KR6c0208_008-T.yaml, hash: 'sha256:d2e026301e6c40e9a717d43de56d68a3dad86130c5b7771a54b548a246f3de56'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0208_000-T.markers.yaml, hash: 'sha256:79ccbda5f9449e459e9a903942a925a932c3680005163884fe76dc84754b3dfe'}
+  - {seq: 2, role: markers, filename: assets/KR6c0208_002-T.markers.yaml, hash: 'sha256:678769a80bebf8b7c1dcd33ea0d42404846a508b8f80fb66299bfafe945951de'}
+  - {seq: 3, role: markers, filename: assets/KR6c0208_003-T.markers.yaml, hash: 'sha256:4880ee5b52f4f3bc08eca7c4e842fc6d4a55987f67b2068bc08f1d73f0478482'}
+  - {seq: 4, role: markers, filename: assets/KR6c0208_004-T.markers.yaml, hash: 'sha256:1f654b0d9a5186eb890a23aab704e29953757d5e43960afd4310059f927d90a6'}
+  - {seq: 5, role: markers, filename: assets/KR6c0208_005-T.markers.yaml, hash: 'sha256:a6e0ccb2f5f0c98fa6b1648cdb57360c45dcba56d46083e6a2ac8d9c22cd6465'}
+  - {seq: 6, role: markers, filename: assets/KR6c0208_006-T.markers.yaml, hash: 'sha256:9c92d3bb7e4998ff85bc095aa97591898fd6c521a27bd12e27e5e78523c4f3fd'}
+  - {seq: 7, role: markers, filename: assets/KR6c0208_007-T.markers.yaml, hash: 'sha256:5b38e2e389128823f320e2c8618306932d210c00e6e9c9750731e01e9e3005c8'}
+  - {seq: 8, role: markers, filename: assets/KR6c0208_008-T.markers.yaml, hash: 'sha256:1be8107bf7b233476cc592178b74e416d52a7a8a909f844f454e0f3b2e8c9026'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6c0208_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 20712
+  label: '仁王護國般若波羅蜜多經疏
+
+    第一上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0208_T_001a-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0208_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 18052
+  label: '仁王護國般若波羅蜜多經疏卷
+
+    上二'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0208_T_001b-mulu-1
+    span:
+    - body
+    - 10882
+    - 10882
+  label: 2 觀如來品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0208_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 22640
+  label: '仁王護國般若波羅蜜多經疏卷
+
+    中一'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0208_T_002a-mulu-1
+    span:
+    - body
+    - 10440
+    - 10440
+  label: 3 菩薩行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0208_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 20812
+  label: '仁王護國般若波羅蜜多經疏卷
+
+    中二'
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0208_T_002b-mulu-1
+    span:
+    - body
+    - 13800
+    - 13800
+  label: 4 二諦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0208_T_003a-juan-start
+    span:
+    - body
+    - 0
+    - 16326
+  label: '仁王護國般若波羅蜜多經疏卷
+
+    下'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0208_T_003a-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 5 護國品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0208_T_003a-mulu-2
+    span:
+    - body
+    - 6245
+    - 6245
+  label: 6 不思議品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0208_T_003a-mulu-3
+    span:
+    - body
+    - 9422
+    - 9422
+  label: 7 奉持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6c0208_T_003b-juan-start
+    span:
+    - body
+    - 0
+    - 18040
+  label: '仁王護國般若波羅蜜多經疏卷
+
+    下'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6c0208_T_003c-juan-start
+    span:
+    - body
+    - 0
+    - 14976
+  label: '仁王護國般若波羅蜜多經疏卷
+
+    下三'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6c0208_T_003c-mulu-1
+    span:
+    - body
+    - 10963
+    - 10963
+  label: 8 囑累品
+  type: mulu
+  level: 1
+hash: sha256:f0186babafad86a7a80f750de1ed260c6cec8562a9c0589584b2a78527c2b8f5

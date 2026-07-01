@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0208/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 仁王護國般若波羅蜜多經疏
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T33/T33n1709.xml
+    old_id: T33n1709
+hash: sha256:c65c984fa24699dda1d25ae8c61f549101af40852acdee0189e7dfa06703b0cd
