@@ -12,7 +12,7 @@ body:
       中一', id: KR6c0208_T_002a-juan-start, juan_n: 002a, jhead: '仁王護國般若波羅蜜多經疏卷
 
       中一'}
-  - {type: 品, offset: 10440, content: 3 菩薩行品, id: KR6c0208_T_002a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 10440, content: 3 菩薩行品, id: KR6c0208_T_002a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 22640, content: 仁王護國般若波羅蜜多經疏卷中一終, id: KR6c0208_T_002a-juan-end, juan_n: 002a, jhead: 仁王護國般若波羅蜜多經疏卷中一終}
 metadata:
   title: 仁王護國般若波羅蜜多經疏
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T33/T33n1709.xml
     old_id: T33n1709
-hash: sha256:06e4d335f3e3b2811c15901d23ca6856b16198cb88d9b85852f048c0e63ea36a
+hash: sha256:d834ed215cf15de3f5b647af8b8e2c82b05591b3a9cb58ab961b1ea1205bf57a

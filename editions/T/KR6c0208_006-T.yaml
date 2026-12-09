@@ -12,9 +12,9 @@ body:
       下', id: KR6c0208_T_003a-juan-start, juan_n: 003a, jhead: '仁王護國般若波羅蜜多經疏卷
 
       下'}
-  - {type: 品, offset: 14, content: 5 護國品, id: KR6c0208_T_003a-mulu-1, level: '1'}
-  - {type: 品, offset: 6245, content: 6 不思議品, id: KR6c0208_T_003a-mulu-2, level: '1'}
-  - {type: 品, offset: 9422, content: 7 奉持品, id: KR6c0208_T_003a-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 14, content: 5 護國品, id: KR6c0208_T_003a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 6245, content: 6 不思議品, id: KR6c0208_T_003a-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 9422, content: 7 奉持品, id: KR6c0208_T_003a-mulu-3, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 16326, content: 仁王護國般若波羅蜜多經疏卷下一, id: KR6c0208_T_003a-juan-end, juan_n: 003a, jhead: 仁王護國般若波羅蜜多經疏卷下一}
 metadata:
   title: 仁王護國般若波羅蜜多經疏
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T33/T33n1709.xml
     old_id: T33n1709
-hash: sha256:9aec28c8411126f6859048fac9bc179b6224ea9a135b0b21181cfc2d8a71594a
+hash: sha256:e9519e5ff3dd0641aea980d23dd096b651009ba338e013edae8ddf1abafa8f9a

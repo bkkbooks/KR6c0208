@@ -12,7 +12,7 @@ body:
       下三', id: KR6c0208_T_003c-juan-start, juan_n: 003c, jhead: '仁王護國般若波羅蜜多經疏卷
 
       下三'}
-  - {type: 品, offset: 10963, content: 8 囑累品, id: KR6c0208_T_003c-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 10963, content: 8 囑累品, id: KR6c0208_T_003c-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 14675, content: 仁王經疏卷下三終, id: KR6c0208_T_003c-juan-end, juan_n: 003c, jhead: 仁王經疏卷下三終}
 metadata:
   title: 仁王護國般若波羅蜜多經疏
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T33/T33n1709.xml
     old_id: T33n1709
-hash: sha256:d2e026301e6c40e9a717d43de56d68a3dad86130c5b7771a54b548a246f3de56
+hash: sha256:6150a3f5802ec31541a9c3d9f56f6a0e70f1ddcf8b50c62cfcda28a2fe6df050
